@@ -32,7 +32,7 @@ oxlint .
 
 ## Configure
 
-Use your project's `.oxlintrc.json`. See the [upstream documentation](https://oxc.rs/docs/guide/usage/linter.html) for settings and editor integration.
+Use your project's `.oxlintrc.json`. See the [upstream documentation](https://oxc.rs/docs/guide/usage/linter) for settings and editor integration.
 
 ```bash
 sudo snap connect oxlint:removable-media   # optional: /media, /mnt
