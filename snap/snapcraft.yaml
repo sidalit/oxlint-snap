@@ -1,6 +1,6 @@
 name: oxlint
 base: core26
-version: '1.98.0'
+version: '1.99.0'
 title: Oxlint
 icon: snap/gui/oxlint.png
 summary: Fast JavaScript and TypeScript linter
