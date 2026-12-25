@@ -6,8 +6,23 @@ icon: snap/gui/oxlint.png
 summary: Fast JavaScript and TypeScript linter
 description: |
   Oxlint checks JavaScript and TypeScript projects with built-in lint rules,
-  automatic fixes and a language server. This snap provides the standalone
-  command-line application distributed through GitHub releases.
+  automatic fixes and a language server.
+
+  **Getting started**
+
+  Check a project:
+
+     cd ~/my-project
+     oxlint .
+
+  **Settings**
+
+  Settings are read from the .oxlintrc.json file of your project.
+
+  **Access**
+
+  Oxlint can check projects in your home directory. JavaScript plugins and
+  type-aware rules are unavailable.
 license: MIT
 grade: stable
 confinement: strict
